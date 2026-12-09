@@ -1,0 +1,12 @@
+
+POST http://localhost/pharmacy_api/medicines.php
+Content-Type: application/json
+
+{
+  "name": "Paracetamol",
+  "category": "Pain relief",
+  "price": 500,
+  "quantity": 100,
+  "expiry_date": "2027-12-31",
+  "supplier_id": null
+}
